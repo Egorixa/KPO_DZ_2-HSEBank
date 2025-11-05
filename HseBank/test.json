@@ -1,0 +1,46 @@
+{
+  "accounts": [
+    {
+      "Id": 1,
+      "Name": "Main",
+      "Balance": 1200
+    },
+    {
+      "Id": 2,
+      "Name": "Savings",
+      "Balance": 8000
+    }
+  ],
+  "categories": [
+    {
+      "Id": 1,
+      "Type": 0,
+      "Name": "Salary"
+    },
+    {
+      "Id": 2,
+      "Type": 1,
+      "Name": "Food"
+    }
+  ],
+  "operations": [
+    {
+      "Id": 1,
+      "Type": 0,
+      "BankAccountId": 1,
+      "Amount": 5000,
+      "Date": "2025-10-01T00:00:00",
+      "Description": "October Salary",
+      "CategoryId": 1
+    },
+    {
+      "Id": 2,
+      "Type": 1,
+      "BankAccountId": 1,
+      "Amount": 1000,
+      "Date": "2025-10-05T00:00:00",
+      "Description": "Groceries",
+      "CategoryId": 2
+    }
+  ]
+}

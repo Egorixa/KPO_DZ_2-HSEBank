@@ -1,0 +1,12 @@
+#accounts
+Id,Name,Balance
+1,Main,1200
+2,Savings,8000
+#categories
+Id,Name,Type
+1,Salary,Income
+2,Food,Expense
+#operations
+Id,Type,BankAccountId,CategoryId,Amount,Date,Description
+1,Income,1,1,5000,2025-10-01,October Salary
+2,Expense,1,2,1000,2025-10-05,Groceries
